@@ -28,13 +28,13 @@ flowchart LR
   G --chunks--> PROC
   IM --chunks--> PROC
   VL --coords--> PROC
-  VO --"objects"--> PROC
+  VO --'objects'--> PROC
   AL --> PROC
   AO --> PROC
   RET --> PROC
   PROC --rule‑fire--> G
   PROC --rule‑fire--> IM
-  PROC --recall req.--> RET
+  PROC --recall req--> RET
   PROC --actions--> VL & VO & MAN & VOC
   RET --retrieve--> DECMEM
   DECMEM --activation--> RET
